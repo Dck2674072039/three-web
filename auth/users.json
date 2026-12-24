@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-24T09:42:25.901Z",
+  "users": [
+    {
+      "id": "82625c72-74a6-48fc-a07d-3b690a8bdc6b",
+      "username": "demo_test_user",
+      "nickname": "测试用户",
+      "role": "系统管理员",
+      "salt": "ca1d249ba3c2a04fe188868af9a04cf5",
+      "passwordHash": "c3e0fc1c55af246bc575feca15644a1e7d0bbac8ee3b5e9780b6447d99929828",
+      "createdAt": "2026-12-24T09:42:25.901Z"
+    }
+  ]
+}
