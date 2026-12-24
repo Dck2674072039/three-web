@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T11:31:25.319Z",
+  "updatedAt": "2026-12-24T11:32:03.553Z",
   "users": [
     {
       "id": "17695772-90d1-4257-adac-ab5f7bfa1c0a",
@@ -10,15 +10,6 @@
       "salt": "64e03088c40e568f6c708e9ed01b5e6e",
       "passwordHash": "36e469fae0a72016c439765c0e1fa14775ce7e3457808f2aab65049b79e01d9e",
       "createdAt": "2026-12-24T10:09:22.723Z"
-    },
-    {
-      "id": "1c89b5a8-2d47-4f33-8b66-5c6c9a6b36c5",
-      "username": "cloud_test_01",
-      "nickname": "cloudtest",
-      "role": "运营人员",
-      "salt": "96a6cd02167c57e6d53620cfc8e6ef35",
-      "passwordHash": "982adc812b0b3415b986800b1584918d0a406438f81b3d37d7f2e542c96c59b4",
-      "createdAt": "2026-12-24T11:31:25.318Z"
     }
   ]
 }
