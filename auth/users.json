@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T10:18:27.317Z",
+  "updatedAt": "2026-12-24T10:19:21.284Z",
   "users": [
     {
       "id": "17695772-90d1-4257-adac-ab5f7bfa1c0a",
@@ -10,15 +10,6 @@
       "salt": "64e03088c40e568f6c708e9ed01b5e6e",
       "passwordHash": "36e469fae0a72016c439765c0e1fa14775ce7e3457808f2aab65049b79e01d9e",
       "createdAt": "2026-12-24T10:09:22.723Z"
-    },
-    {
-      "id": "6d0fa3fd-44a2-4a29-9b72-0666d8079e95",
-      "username": "pub_test_01",
-      "nickname": "��������",
-      "role": "运营人员",
-      "salt": "a52982ae9bf72c238a2631c6a403afdc",
-      "passwordHash": "f678e0f180b2c0fed4de9c7b240bfadbf2243fdfd9709c90b28f045e5f54eb71",
-      "createdAt": "2026-12-24T10:18:27.316Z"
     }
   ]
 }
