@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-24T10:09:22.723Z",
+  "users": [
+    {
+      "id": "17695772-90d1-4257-adac-ab5f7bfa1c0a",
+      "username": "18725240280",
+      "nickname": "段春考",
+      "role": "系统管理员",
+      "salt": "64e03088c40e568f6c708e9ed01b5e6e",
+      "passwordHash": "36e469fae0a72016c439765c0e1fa14775ce7e3457808f2aab65049b79e01d9e",
+      "createdAt": "2026-12-24T10:09:22.723Z"
+    }
+  ]
+}
