@@ -1,15 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T11:50:30.107Z",
+  "updatedAt": "2026-12-24T11:56:05.224Z",
   "users": [
     {
       "id": "17695772-90d1-4257-adac-ab5f7bfa1c0a",
       "username": "18725240280",
       "nickname": "段春考",
       "role": "系统管理员",
-      "salt": "64e03088c40e568f6c708e9ed01b5e6e",
-      "passwordHash": "36e469fae0a72016c439765c0e1fa14775ce7e3457808f2aab65049b79e01d9e",
-      "createdAt": "2026-12-24T10:09:22.723Z"
+      "salt": "a8bc42ac264609c270946c3069299f9f",
+      "passwordHash": "3fea7e5c4d5789b1b6cd90a4ae84ec78c21f58985910f844cefcda4dd8e5c0d7",
+      "createdAt": "2026-12-24T10:09:22.723Z",
+      "updatedAt": "2026-12-24T11:56:05.224Z"
     }
   ]
 }
